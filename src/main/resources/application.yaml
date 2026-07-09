@@ -5,6 +5,9 @@ spring:
     mcp:
       server:
         name: score-mock
+        version: 1.0.0
+        type: SYNC
+        protocol: STREAMABLE
 
 server:
   port: 8090
