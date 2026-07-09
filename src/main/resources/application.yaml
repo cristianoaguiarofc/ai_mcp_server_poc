@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: ai_mcp_server_poc
+  ai:
+    mcp:
+      server:
+        name: score-mock
+
+server:
+  port: 8090
